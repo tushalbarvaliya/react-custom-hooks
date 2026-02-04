@@ -5,7 +5,7 @@ function App() {
   const { data, errors, isFetching } = useFetch();
   return (
     <>
-      <h1 className="text-4xl capitalize font-bold text-center mt-4">
+      <h1 className="text-4xl capitalize font-bold text-center my-4">
         comments
       </h1>
       {isFetching && !errors && (
